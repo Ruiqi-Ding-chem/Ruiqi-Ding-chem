@@ -1,10 +1,6 @@
 # Ruiqi Ding
 
-Organic and computational chemist. I did my Ph.D. in organic chemistry at the University of Pittsburgh (2021–2026), co-advised by Peng Liu (computational chemistry) and Yiming Wang (synthetic methodology). Before that I studied chemistry at Peking University.
-
-My research combines synthesis and computation in transition-metal catalysis. In the lab I develop and study Fe- and Ir-catalyzed C–H functionalization reactions, from optimization and substrate scope to in situ NMR and kinetics. With DFT I work out reaction mechanisms, catalyst speciation, selectivity and ligand effects, and I test those models against my own experiments.
-
-I also write Python tools for the routine parts of this work: DFT input generation, cluster job submission, output parsing, NMR kinetics and figures. The repositories below are the ones I have cleaned up for other people to use. I build them with AI coding assistants (Claude Code and Codex). I write the specifications, review what the assistants produce, and test it on problems from my own research.
+Organic and computational chemist. 
 
 ## Tools
 
