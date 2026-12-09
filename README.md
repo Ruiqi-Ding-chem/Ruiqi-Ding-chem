@@ -11,4 +11,4 @@ Organic and computational chemist.
 ## Links
 
 - Publications: [Google Scholar](https://scholar.google.com/citations?user=T1kuRu8AAAAJ) · [ORCID](https://orcid.org/0000-0002-2043-1524)
-- [LinkedIn](https://www.linkedin.com/in/ruiqi-ding-08a6491b5)
+
